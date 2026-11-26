@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 225.4 128.5">
+  <!-- Generator: Adobe Illustrator 31.0.0, SVG Export Plug-In . SVG Version: 2.1.5 Build 84)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #dce3de;
+      }
+
+      .st1 {
+        fill: #4ba4df;
+      }
+
+      .st2 {
+        fill: none;
+        stroke: #fff;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 6px;
+      }
+
+      .st3 {
+        fill: #0bb4ff;
+      }
+    </style>
+  </defs>
+  <g id="_상품들">
+    <g id="_11_correction_tape">
+      <g>
+        <path class="st3" d="M29.4,9.9Q3.9,15.3.4,46.8q-3.9,48.8,29.9,73.3,27.1,16.8,58.3,0l102.5-56.6,30.5-39.2L186.8,0,62.6,2.9,29.4,9.9Z"/>
+        <path class="st0" d="M175.4,4.4l30.9,20.1-17.6,23.1-25.9-15.9L175.4,4.4Z"/>
+        <path class="st0" d="M206,18.4h19.4s-3.3,12.9-3.3,12.9l-16.7,3.6L206,18.4Z"/>
+        <circle class="st0" cx="52.8" cy="67.3" r="39"/>
+        <circle class="st1" cx="52.8" cy="67.3" r="22"/>
+        <circle class="st0" cx="132.9" cy="40.1" r="17"/>
+        <circle class="st1" cx="132.9" cy="40.1" r="7"/>
+        <path class="st2" d="M76.8,88.8l71.5-38.7"/>
+      </g>
+    </g>
+  </g>
+</svg>

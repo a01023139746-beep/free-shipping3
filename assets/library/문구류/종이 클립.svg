@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 224.6 183.3">
+  <!-- Generator: Adobe Illustrator 31.0.0, SVG Export Plug-In . SVG Version: 2.1.5 Build 84)  -->
+  <defs>
+    <style>
+      .st0 {
+        stroke: #ff1542;
+      }
+
+      .st0, .st1 {
+        fill: none;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 7.2px;
+      }
+
+      .st1 {
+        stroke: #1dacfc;
+      }
+    </style>
+  </defs>
+  <g id="_상품들">
+    <g id="_24_paper_clips">
+      <path class="st1" d="M46,130.2l43.5-89.2c10.9-22.3,42.6-6.9,31.7,15.4l-44.9,92.1c-15.1,30.9-66.1,6-51.1-24.9l43.5-89.2c22.1-45.3,90.4-12,68.3,33.3l-43.5,89.2c-24.5,50.3-110.1,8.6-85.5-41.7L43,43.2"/>
+      <path class="st0" d="M122.9,118.9l46.6-87.6c11.6-21.9,42.7-5.3,31.1,16.6l-48.1,90.4c-16.1,30.4-66.3,3.7-50.2-26.7l46.6-87.6c23.7-44.5,90.8-8.8,67.1,35.7l-46.5,87.6c-26.3,49.4-110.4,4.7-84.1-44.7L123,32"/>
+    </g>
+  </g>
+</svg>

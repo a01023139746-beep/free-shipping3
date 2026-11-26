@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760.9 347.51">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ff6700;
+      }
+
+      .cls-2 {
+        fill: #d85988;
+      }
+
+      .cls-3 {
+        fill: #fff597;
+      }
+    </style>
+  </defs>
+  <g id="Layer_10" data-name="Layer 10">
+    <g id="_12_sticky_notes" data-name="12_sticky_notes">
+      <rect class="cls-1" x="317.16" y="18.26" width="202" height="191" rx="3" ry="3" transform="translate(30.19 -79.31) rotate(11.24)"/>
+      <rect class="cls-2" x="558.9" y="156.51" width="202" height="191" rx="3" ry="3"/>
+      <path class="cls-3" d="M0,33.2L199.25,0l26.96,161.77-31.08,38.63-162.75,27.12L0,33.2Z"/>
+    </g>
+  </g>
+</svg>

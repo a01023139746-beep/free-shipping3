@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 202 234">
+  <!-- Generator: Adobe Illustrator 31.0.0, SVG Export Plug-In . SVG Version: 2.1.5 Build 84)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #dce3de;
+      }
+
+      .st1 {
+        fill-rule: evenodd;
+      }
+
+      .st1, .st2 {
+        fill: #ff0074;
+      }
+
+      .st3 {
+        fill: #313439;
+      }
+
+      .st4 {
+        fill: #858c8d;
+      }
+
+      .st2 {
+        stroke: #ff0074;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 19px;
+      }
+    </style>
+  </defs>
+  <g id="_상품들">
+    <g id="_17_scissors">
+      <path class="st0" d="M95,120L34,7q-9-15-12,2l28,113,38,27L95,120Z"/>
+      <path class="st4" d="M107,120L168,7q9-15,12,2l-28,113-38,27L107,120Z"/>
+      <path class="st2" d="M81,125l-32,46M121,125l32,46"/>
+      <path class="st1" d="M0,191c0,23.8,17.5,43,39,43s39-19.2,39-43h0c0-23.7-17.5-43-39-43S0,167.3,0,191H0ZM19,191c0,13.3,9,24,20,24s20-10.7,20-24-9-24-20-24S19,177.8,19,191Z"/>
+      <path class="st1" d="M124,191c0,23.8,17.5,43,39,43s39-19.2,39-43h0c0-23.7-17.5-43-39-43S124,167.3,124,191H124ZM143,191c0,13.3,8.9,24,20,24s20-10.7,20-24-8.9-24-20-24S143,177.8,143,191Z"/>
+      <circle class="st4" cx="101" cy="125" r="16"/>
+      <circle class="st3" cx="101" cy="125" r="6"/>
+    </g>
+  </g>
+</svg>

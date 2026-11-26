@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 139.15 224.29">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #dce3de;
+      }
+
+      .cls-2 {
+        fill: #ff6700;
+      }
+
+      .cls-3 {
+        fill: #313439;
+      }
+
+      .cls-4 {
+        fill: #858c8d;
+      }
+
+      .cls-5 {
+        fill: none;
+        stroke: #858c8d;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 2px;
+      }
+    </style>
+  </defs>
+  <g id="_상품들" data-name="상품들">
+    <g id="_18_utility_knife" data-name="18_utility_knife">
+      <g>
+        <rect class="cls-2" x="-26.49" y="97.35" width="180" height="67" rx="12" ry="12" transform="translate(-81.75 138.19) rotate(-67)"/>
+        <rect class="cls-3" x="-9.53" y="108.74" width="150" height="35" rx="5" ry="5" transform="translate(-76.32 137.18) rotate(-67)"/>
+        <rect class="cls-4" x=".82" y="120.81" width="125" height="21" rx="2" ry="2" transform="translate(-82.29 138.29) rotate(-67)"/>
+        <rect class="cls-3" x="47.05" y="109.65" width="32" height="42" rx="5" ry="5" transform="translate(-81.85 137.64) rotate(-67)"/>
+        <rect class="cls-3" x="21.04" y="169.15" width="24" height="67" rx="8" ry="8" transform="translate(-166.41 153.88) rotate(-67)"/>
+        <path class="cls-1" d="M78.89,39.6l12.5-29.46L139.15,0l-23.44,55.23L78.89,39.6Z"/>
+        <path class="cls-5" d="M89.72,19.21l37.82,3.02"/>
+        <path class="cls-5" d="M83.08,34.86l37.82,3.02"/>
+        <rect class="cls-4" x="62.62" y="114.97" width="4" height="24" rx="1" ry="1" transform="translate(-77.51 136.84) rotate(-67)"/>
+      </g>
+    </g>
+  </g>
+</svg>

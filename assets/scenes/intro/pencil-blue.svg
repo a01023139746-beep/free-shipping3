@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200.94 27.04"><style>
+      .st0 {
+        fill: #ff6700;
+      }
+
+      .st1 {
+        fill: #39ff89;
+      }
+
+      .st2 {
+        fill: #313439;
+      }
+
+      .st3 {
+        fill: #00b1ff;
+      }
+
+      .st4 {
+        fill: #e3c7a1;
+      }
+
+      .st5 {
+        fill: #fc2285;
+      }
+
+      .st6 {
+        fill: #ffea27;
+      }
+    </style><g transform="translate(81.50 13.54) rotate(73) translate(-144.84 -114.25)"><rect class="st3" x="63.3" y="100.8" width="163" height="27" transform="translate(-6.8 219.3) rotate(-73)"/><path class="st4" d="M155.7,32.4L179.7,0l1.8,40.3L155.7,32.4Z"/><path class="st3" d="M169.8,13.7L179.7,0l.6,16.9L169.8,13.7Z"/><rect class="st2" x="116.4" y="172.5" width="13" height="27" rx="2" ry="2" transform="translate(-90.9 249.1) rotate(-73)"/></g></svg>

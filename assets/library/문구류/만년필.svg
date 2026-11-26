@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 190.9 250.4">
+  <!-- Generator: Adobe Illustrator 31.0.0, SVG Export Plug-In . SVG Version: 2.1.5 Build 84)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: none;
+        stroke: #313439;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 2.5px;
+      }
+
+      .st1 {
+        fill: #313439;
+      }
+
+      .st2 {
+        fill: #858c8d;
+      }
+
+      .st3 {
+        fill: #ffe600;
+      }
+
+      .st4 {
+        fill: #0d3a1f;
+      }
+    </style>
+  </defs>
+  <g id="_상품들">
+    <g id="_04_fountain_pen">
+      <g>
+        <rect class="st4" x="-16.5" y="146" width="112" height="46" rx="7" ry="7" transform="translate(-133.7 157.4) rotate(-73)"/>
+        <path class="st4" d="M1.2,215.9l44,13.4q-11.1,25.9-30.2,20.1T1.2,215.9Z"/>
+        <rect class="st2" x="48.1" y="98.2" width="12" height="46" transform="translate(-77.6 137.6) rotate(-73)"/>
+        <path class="st3" d="M39.5,104.2l36.6-54.7-.3,65.8L39.5,104.2Z"/>
+        <path class="st0" d="M72.3,61.9l-12.9,42.1"/>
+        <circle class="st1" cx="60.9" cy="99.2" r="4"/>
+        <rect class="st4" x="77.3" y="50" width="146" height="47" rx="13" ry="13" transform="translate(36.1 195.7) rotate(-73)"/>
+        <rect class="st3" x="129.4" y="98.7" width="12" height="47" transform="translate(-21.1 216) rotate(-73)"/>
+        <rect class="st3" x="142.6" y="54" width="65" height="7" rx="3" ry="3" transform="translate(68.9 208.1) rotate(-73)"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 216 190">
+  <!-- Generator: Adobe Illustrator 31.0.0, SVG Export Plug-In . SVG Version: 2.1.5 Build 84)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #dce3de;
+      }
+
+      .st1, .st2 {
+        fill: #ffed6e;
+      }
+
+      .st3 {
+        fill: #ff7110;
+      }
+
+      .st2 {
+        fill-rule: evenodd;
+      }
+
+      .st4 {
+        fill: #858c8d;
+      }
+    </style>
+  </defs>
+  <g id="_상품들">
+    <g id="_20_tape_roll">
+      <path class="st2" d="M0,91c0,50.3,40.7,91,91,91s91-40.7,91-91S141.3,0,91,0,0,40.7,0,91ZM47,91c0,24.3,19.7,44,44,44s44-19.7,44-44-19.7-44-44-44S47,66.7,47,91Z"/>
+      <path class="st3" d="M150,22l52,25v127h-40v-87l-21-12L150,22Z"/>
+      <path class="st1" d="M162,163h40l14,20h-54V163Z"/>
+      <path class="st0" d="M162,178h51v12h-51V178Z"/>
+      <path class="st4" d="M166,190l4-7,4,7H166Z"/>
+      <path class="st4" d="M174,190l4-7,4,7H174Z"/>
+      <path class="st4" d="M182,190l4-7,4,7H182Z"/>
+      <path class="st4" d="M190,190l4-7,4,7H190Z"/>
+      <path class="st4" d="M198,190l4-7,4,7H198Z"/>
+      <path class="st4" d="M206,190l4-7,4,7H206Z"/>
+    </g>
+  </g>
+</svg>

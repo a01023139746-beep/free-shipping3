@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 217 211">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #313439;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 2px;
+      }
+
+      .cls-2 {
+        fill: #64ffa6;
+        fill-rule: evenodd;
+      }
+    </style>
+  </defs>
+  <g id="_상품들" data-name="상품들">
+    <g id="_16_set_square" data-name="16_set_square">
+      <path class="cls-2" d="M1,210V0l216,210H1ZM48,165v-67l69,67H48Z"/>
+      <path class="cls-1" d="M1,23h21"/>
+      <path class="cls-1" d="M1,41h14"/>
+      <path class="cls-1" d="M1,59h14"/>
+      <path class="cls-1" d="M1,77h21"/>
+      <path class="cls-1" d="M1,95h14"/>
+      <path class="cls-1" d="M1,113h14"/>
+      <path class="cls-1" d="M1,131h21"/>
+      <path class="cls-1" d="M1,149h14"/>
+      <path class="cls-1" d="M1,167h14"/>
+      <path class="cls-1" d="M1,185h21"/>
+      <path class="cls-1" d="M30,210v-21"/>
+      <path class="cls-1" d="M48,210v-14"/>
+      <path class="cls-1" d="M66,210v-14"/>
+      <path class="cls-1" d="M84,210v-21"/>
+      <path class="cls-1" d="M102,210v-14"/>
+      <path class="cls-1" d="M120,210v-14"/>
+      <path class="cls-1" d="M138,210v-21"/>
+      <path class="cls-1" d="M156,210v-14"/>
+      <path class="cls-1" d="M174,210v-14"/>
+      <path class="cls-1" d="M192,210v-21"/>
+    </g>
+  </g>
+</svg>

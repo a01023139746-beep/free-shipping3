@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 119.7 218.2">
+  <!-- Generator: Adobe Illustrator 31.0.0, SVG Export Plug-In . SVG Version: 2.1.5 Build 84)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #dce3de;
+      }
+
+      .st1 {
+        stroke: #313439;
+        stroke-width: 5px;
+      }
+
+      .st1, .st2 {
+        fill: none;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .st3 {
+        fill: #ff1542;
+      }
+
+      .st4 {
+        fill: #313439;
+      }
+
+      .st2 {
+        stroke: #dce3de;
+        stroke-width: 6px;
+      }
+
+      .st5 {
+        fill: #ff2934;
+      }
+    </style>
+  </defs>
+  <g id="_상품들">
+    <g id="_05_gel_pen">
+      <g>
+        <rect class="st3" x="-27.5" y="88.9" width="156" height="38" rx="7" ry="7" transform="translate(-68.6 110.1) rotate(-66)"/>
+        <rect class="st5" x="5.9" y="140.3" width="46" height="32" rx="4" ry="4" transform="translate(-125.6 119.2) rotate(-66)"/>
+        <path class="st0" d="M5.1,173l27.4,12.2-20.5,21.5-9.2-4L5.1,173Z"/>
+        <path class="st1" d="M7.8,203.8l-5.3,11.9"/>
+        <rect class="st3" x="19" y="33.3" width="109" height="46" rx="9" ry="9" transform="translate(-7.8 100.5) rotate(-66)"/>
+        <path class="st2" d="M106.7,33.3l10,4.5-27.6,62.1q-4.1,9.1-11.4,5.9"/>
+        <rect class="st4" x="47.7" y="77.6" width="12" height="46" transform="translate(-60 108.8) rotate(-66)"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 215.5 245">
+  <!-- Generator: Adobe Illustrator 31.0.0, SVG Export Plug-In . SVG Version: 2.1.5 Build 84)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #43c5ff;
+      }
+
+      .st1 {
+        fill: #313439;
+      }
+
+      .st2 {
+        fill: #858c8d;
+      }
+
+      .st3 {
+        fill: #fff;
+      }
+
+      .st4 {
+        fill: none;
+        stroke: #dce3de;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 5px;
+      }
+    </style>
+  </defs>
+  <g id="_상품들">
+    <g id="_14_spiral_notebook">
+      <rect class="st0" x="20.5" y="0" width="195" height="245" rx="8" ry="8"/>
+      <rect class="st1" x="20.5" y="0" width="23" height="245" rx="4" ry="4"/>
+      <rect class="st3" x="62.5" y="41" width="126" height="62" rx="3" ry="3"/>
+      <rect class="st1" x="77.5" y="60" width="95" height="8" rx="1" ry="1"/>
+      <rect class="st2" x="77.5" y="77" width="61" height="5" rx="1" ry="1"/>
+      <path class="st4" d="M36.5,21H15.5q-13,0-13,8t13,8h21"/>
+      <path class="st4" d="M36.5,47H15.5q-13,0-13,8t13,8h21"/>
+      <path class="st4" d="M36.5,73H15.5q-13,0-13,8t13,8h21"/>
+      <path class="st4" d="M36.5,99H15.5q-13,0-13,8t13,8h21"/>
+      <path class="st4" d="M36.5,125H15.5q-13,0-13,8t13,8h21"/>
+      <path class="st4" d="M36.5,151H15.5q-13,0-13,8t13,8h21"/>
+      <path class="st4" d="M36.5,177H15.5q-13,0-13,8t13,8h21"/>
+      <path class="st4" d="M36.5,203H15.5q-13,0-13,8t13,8h21"/>
+    </g>
+  </g>
+</svg>

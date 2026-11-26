@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190.74 204.01">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ff6700;
+      }
+
+      .cls-2 {
+        fill: #313439;
+      }
+
+      .cls-3 {
+        fill: #f7ea52;
+      }
+    </style>
+  </defs>
+  <g id="_상품들" data-name="상품들">
+    <g id="_07_highlighter" data-name="07_highlighter">
+      <g>
+        <rect class="cls-3" x="-22.83" y="81.73" width="158" height="76" rx="13" ry="13" transform="translate(-74.4 140.72) rotate(-74)"/>
+        <rect class="cls-1" x="15.2" y="132.19" width="53" height="76" rx="9" ry="9" transform="translate(-133.39 163.37) rotate(-74)"/>
+        <rect class="cls-2" x="65.93" y="13.07" width="21" height="72" rx="4" ry="4" transform="translate(8.19 109.02) rotate(-74)"/>
+        <path class="cls-1" d="M56.26,32.37l8.27-28.84L110.27,0l-7.87,45.6L56.26,32.37Z"/>
+        <rect class="cls-3" x="100.1" y="111.41" width="104" height="55" rx="9" ry="9" transform="translate(-23.35 246.83) rotate(-74)"/>
+        <rect class="cls-1" x="138.76" y="129.57" width="62" height="8" rx="3" ry="3" transform="translate(-5.43 259.94) rotate(-74)"/>
+      </g>
+    </g>
+  </g>
+</svg>
