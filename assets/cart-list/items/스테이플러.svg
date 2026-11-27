@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132.75 92.14">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #dce3de;
+      }
+
+      .cls-2 {
+        fill: #64ffa6;
+      }
+
+      .cls-3 {
+        fill: #313439;
+      }
+
+      .cls-4 {
+        fill: #858c8d;
+      }
+    </style>
+  </defs>
+  <g id="Layer_2-2" data-name="Layer 2">
+    <g id="_19_stapler" data-name="19_stapler">
+      <g>
+        <path class="cls-3" d="M12.42,72.48l116.86-20.61,3.47,19.67L15.89,92.14,12.42,72.48Z"/>
+        <path class="cls-2" d="M11.4,14.15L87.81.68q21.35-3.77,29.02,13.42l9.31,23.27L21.08,55.89,2.21,34.31Q-5.02,22.84,11.4,14.15Z"/>
+        <path class="cls-4" d="M22.4,56.82l103.38-18.23-7.77,11.8-87.08,15.35L22.4,56.82Z"/>
+        <rect class="cls-1" x="15.12" y="66.43" width="116.38" height="6.28" rx="3" ry="3" transform="translate(-10.97 13.79) rotate(-10)"/>
+        <circle class="cls-3" cx="20.09" cy="40.42" r="5.71"/>
+        <rect class="cls-1" x="28.3" y="16.42" width="65.61" height="3.99" rx="2" ry="2" transform="translate(-2.27 10.89) rotate(-10)"/>
+      </g>
+    </g>
+  </g>
+</svg>

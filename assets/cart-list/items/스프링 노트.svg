@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108.22 123.03">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #1dacfc;
+      }
+
+      .cls-2 {
+        fill: #313439;
+      }
+
+      .cls-3 {
+        fill: #858c8d;
+      }
+
+      .cls-4 {
+        fill: #fff;
+      }
+
+      .cls-5 {
+        fill: none;
+        stroke: #dce3de;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 2.51px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_2-2" data-name="Layer 2">
+    <g id="_14_spiral_notebook" data-name="14_spiral_notebook">
+      <rect class="cls-1" x="10.29" width="97.92" height="123.03" rx="8" ry="8"/>
+      <rect class="cls-2" x="10.29" width="11.55" height="123.03" rx="4" ry="4"/>
+      <rect class="cls-4" x="31.39" y="20.59" width="63.27" height="31.13" rx="3" ry="3"/>
+      <rect class="cls-2" x="38.92" y="30.13" width="47.71" height="4.02" rx="1" ry="1"/>
+      <rect class="cls-3" x="38.92" y="38.67" width="30.63" height="2.51" rx="1" ry="1"/>
+      <path class="cls-5" d="M18.33,10.55H7.78q-6.52,0-6.52,4.01t6.52,4.02h10.55"/>
+      <path class="cls-5" d="M18.33,23.6H7.78q-6.52,0-6.52,4.02t6.52,4.02h10.55"/>
+      <path class="cls-5" d="M18.33,36.66H7.78q-6.52,0-6.52,4.02t6.52,4.01h10.55"/>
+      <path class="cls-5" d="M18.33,49.72H7.78q-6.52,0-6.52,4.01t6.52,4.02h10.55"/>
+      <path class="cls-5" d="M18.33,62.77H7.78q-6.52,0-6.52,4.02t6.52,4.02h10.55"/>
+      <path class="cls-5" d="M18.33,75.83H7.78q-6.52,0-6.52,4.02t6.52,4.01h10.55"/>
+      <path class="cls-5" d="M18.33,88.88H7.78q-6.52,0-6.52,4.02t6.52,4.02h10.55"/>
+      <path class="cls-5" d="M18.33,101.94H7.78q-6.52,0-6.52,4.02t6.52,4.02h10.55"/>
+    </g>
+  </g>
+</svg>

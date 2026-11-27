@@ -9,6 +9,11 @@
 <script src="js/crowd-renderer.js" defer></script>
 <script src="js/intro-drop-data.js" defer></script>
 <script src="js/intro.js" defer></script>
+<script src="js/cart-list.js" defer></script>
+<script src="js/popup.js" defer></script>
+<script src="js/receipt-print.js" defer></script>
+<script src="js/hand-digits.js" defer></script>
+<script src="js/receipt-compare.js" defer></script>
 <script src="js/survey.js" defer></script>
 </head>
 <body>
@@ -42,186 +47,66 @@
 <div class="cart-pin-viewport">
 <section class="scene cart cart--entry" id="cart" aria-label="장바구니">
   <img class="layer graphic cart-graphic-01" src="assets/scenes/cart/cart-graphic-01.svg" alt="" draggable="false">
-  <img class="layer graphic cart-graphic-02" src="assets/scenes/cart/cart-graphic-02.svg" alt="" draggable="false">
   <h2 class="layer text cart-text-01">CART</h2>
-  <p class="layer text cart-text-02">담은 상품</p>
-  <img class="layer graphic cart-graphic-03" src="assets/scenes/cart/cart-graphic-03.svg" alt="" draggable="false">
-  <p class="layer text cart-text-03">개수</p>
-  <p class="layer text cart-text-04">가격</p>
-  <p class="layer text cart-text-05">노트</p>
-  <p class="layer text cart-text-06">색연필 세트</p>
-  <p class="layer text cart-text-07">샤프</p>
-  <p class="layer text cart-text-08">12,000원</p>
-  <p class="layer text cart-text-09">9,000원</p>
-  <p class="layer text cart-text-10">6,000원</p>
-  <p class="layer text cart-text-11">4</p>
+  <!-- 담은 상품 표: js/cart-list.js 가 채운다 (노트·색연필 세트·샤프 + 팝업에서 담은 상품) -->
+  <div class="layer cart-table" id="cart-table"></div>
   <i class="layer cart-panel"></i>
-  <img class="layer graphic cart-graphic-04" src="assets/scenes/cart/cart-graphic-04.svg" alt="" draggable="false">
-  <p class="layer text cart-text-12">1</p>
-  <img class="layer graphic cart-graphic-05" src="assets/scenes/cart/cart-graphic-05.svg" alt="" draggable="false">
-  <p class="layer text cart-text-13">1</p>
-  <!-- 06 파일 하나에 샤프 줄 수량 박스(왼쪽)와 버튼(오른쪽 패널)이 같이 들어 있어서, 같은 파일을 두 번 불러 각각 일부만 보여 준다 -->
-  <img class="layer graphic cart-graphic-06b" src="assets/scenes/cart/cart-graphic-06.svg" alt="" draggable="false">
   <img class="layer graphic cart-graphic-06" src="assets/scenes/cart/cart-graphic-06.svg" alt="" draggable="false">
   <p class="layer text cart-text-14">추가 상품 둘러보기</p>
   <p class="layer text cart-text-15">결제하기</p>
-  <p class="layer text cart-text-16">01 노트</p>
-  <p class="layer text cart-text-17">02 색연필 세트</p>
-  <p class="layer text cart-text-18">03 샤프</p>
-  <p class="layer text cart-text-19">12,000원</p>
-  <p class="layer text cart-text-20">9,000원</p>
-  <p class="layer text cart-text-21">6,000원</p>
-  <img class="layer graphic cart-graphic-07" src="assets/scenes/cart/cart-graphic-07.svg" alt="" draggable="false">
-  <p class="layer text cart-text-22">상품 합계</p>
-  <p class="layer text cart-text-23">27,000원</p>
-  <p class="layer text cart-text-24">배송비</p>
-  <p class="layer text cart-text-25">3,000원</p>
-  <img class="layer graphic cart-graphic-08" src="assets/scenes/cart/cart-graphic-08.svg" alt="" draggable="false">
-  <p class="layer text cart-text-26">결제 예정 금액</p>
-  <p class="layer text cart-text-27">30,000원</p>
+  <div class="layer cart-sum" id="cart-sum" aria-label="결제 내역"></div>
   <img class="layer graphic cart-graphic-09" src="assets/scenes/cart/cart-graphic-09.svg" alt="" draggable="false">
   <p class="layer text cart-text-28">잠깐! 무료배송까지 </p>
   <p class="layer text cart-text-29">3,000원 남았어요!!</p>
-  <img class="layer graphic cart-graphic-10" src="assets/scenes/cart/cart-graphic-10.svg" alt="" draggable="false">
   <h2 class="layer text cart-text-30">CART</h2>
   <!-- 추가 상품 둘러보기 → 카트가 어두워지고 "조금 더 담아볼까요?" 팝업 (#product-popup 장면의 팝업 부분을 카트 위에 얹은 것) -->
   <div class="cart-dim" aria-hidden="true"></div>
-  <img class="layer cart-pop graphic product-popup-graphic-10" src="assets/scenes/product-popup/product-popup-graphic-10.svg" alt="" draggable="false">
-  <p class="layer cart-pop text product-popup-text-30">ADD MORE</p>
-  <p class="layer cart-pop text product-popup-text-31">조금 더 담아볼까요?</p>
-  <img class="layer cart-pop graphic product-popup-graphic-11" src="assets/scenes/product-popup/product-popup-graphic-11.svg" alt="" draggable="false">
-  <p class="layer cart-pop text product-popup-text-32">×</p>
-  <p class="layer cart-pop text product-popup-text-33">무료배송까지 3,000원 남았어요!!</p>
-  <p class="layer cart-pop text product-popup-text-34">27,000 / 30,000원</p>
-  <img class="layer cart-pop graphic product-popup-graphic-12" src="assets/scenes/product-popup/product-popup-graphic-12.svg" alt="" draggable="false">
-  <p class="layer cart-pop text product-popup-text-35">선택 상품 담기</p>
-  <p class="layer cart-pop text product-popup-text-36">장바구니로 돌아가기</p>
-  <img class="layer cart-pop graphic product-popup-graphic-13" src="assets/scenes/product-popup/product-popup-graphic-13.svg" alt="" draggable="false">
-  <p class="layer cart-pop text product-popup-text-37">추천 상품</p>
-  <p class="layer cart-pop text product-popup-text-38">필기류</p>
-  <p class="layer cart-pop text product-popup-text-39">노트 · 메모</p>
-  <p class="layer cart-pop text product-popup-text-40">기타 </p>
-  <img class="layer cart-pop graphic product-popup-graphic-14" src="assets/scenes/product-popup/product-popup-graphic-14.svg" alt="" draggable="false">
-  <p class="layer cart-pop text product-popup-text-41">메모지</p>
-  <p class="layer cart-pop text product-popup-text-42">5,000원</p>
-  <p class="layer cart-pop text product-popup-text-43">지우개</p>
-  <p class="layer cart-pop text product-popup-text-44">4,500원</p>
-  <p class="layer cart-pop text product-popup-text-45">크레파스</p>
-  <p class="layer cart-pop text product-popup-text-46">6,000원</p>
-  <p class="layer cart-pop text product-popup-text-47">계산기</p>
-  <p class="layer cart-pop text product-popup-text-48">10,000원</p>
-  <p class="layer cart-pop text product-popup-text-49">커터칼</p>
-  <p class="layer cart-pop text product-popup-text-50">6,000원</p>
-  <p class="layer cart-pop text product-popup-text-51">만년필</p>
-  <p class="layer cart-pop text product-popup-text-52">15,000원</p>
-  <img class="layer cart-pop graphic product-popup-graphic-15" src="assets/scenes/product-popup/product-popup-graphic-15.svg" alt="" draggable="false">
   <div class="cart-bar" aria-hidden="true"><i></i></div>
+  <p class="layer text cart-done-label">무료배송 달성!!</p>
   <button type="button" class="cart-cta" aria-label="결제하기"><span class="cart-cta-cursor" aria-hidden="true"><svg viewBox="0 0 24 28" width="30" height="35"><path d="M3 2v20l5.4-5 3.6 8.2 3.6-1.6-3.6-8.1H20z" fill="#fff" stroke="#000" stroke-width="1.8" stroke-linejoin="round"/></svg></span></button>
+  <button type="button" class="cart-pay" aria-label="결제하기"></button>
   <button type="button" class="cart-cta cart-cta2" aria-label="추가 상품 둘러보기"><span class="cart-cta-cursor" aria-hidden="true"><svg viewBox="0 0 24 28" width="30" height="35"><path d="M3 2v20l5.4-5 3.6 8.2 3.6-1.6-3.6-8.1H20z" fill="#fff" stroke="#000" stroke-width="1.8" stroke-linejoin="round"/></svg></span></button>
 </section>
 </div><!-- /.cart-pin-viewport -->
 </div><!-- /.cart-scroll-track -->
 
-<!-- PDF 02. 추가 상품 선택 팝업 -->
-<section class="scene product-popup" id="product-popup" aria-label="추가 상품 선택 팝업">
-  <img class="layer graphic product-popup-graphic-01" src="assets/scenes/product-popup/product-popup-graphic-01.svg" alt="" draggable="false">
-  <img class="layer graphic product-popup-graphic-02" src="assets/scenes/product-popup/product-popup-graphic-02.svg" alt="" draggable="false">
-  <h2 class="layer text product-popup-text-01">CART</h2>
-  <p class="layer text product-popup-text-02">담은 상품</p>
-  <img class="layer graphic product-popup-graphic-03" src="assets/scenes/product-popup/product-popup-graphic-03.svg" alt="" draggable="false">
-  <p class="layer text product-popup-text-03">개수</p>
-  <p class="layer text product-popup-text-04">가격</p>
-  <p class="layer text product-popup-text-05">노트</p>
-  <p class="layer text product-popup-text-06">색연필 세트</p>
-  <p class="layer text product-popup-text-07">샤프</p>
-  <p class="layer text product-popup-text-08">12,000원</p>
-  <p class="layer text product-popup-text-09">9,000원</p>
-  <p class="layer text product-popup-text-10">6,000원</p>
-  <p class="layer text product-popup-text-11">6</p>
-  <img class="layer graphic product-popup-graphic-04" src="assets/scenes/product-popup/product-popup-graphic-04.svg" alt="" draggable="false">
-  <p class="layer text product-popup-text-12">1</p>
-  <img class="layer graphic product-popup-graphic-05" src="assets/scenes/product-popup/product-popup-graphic-05.svg" alt="" draggable="false">
-  <p class="layer text product-popup-text-13">1</p>
-  <img class="layer graphic product-popup-graphic-06" src="assets/scenes/product-popup/product-popup-graphic-06.svg" alt="" draggable="false">
-  <p class="layer text product-popup-text-14">추가 상품 둘러보기</p>
-  <p class="layer text product-popup-text-15">결제하기</p>
-  <p class="layer text product-popup-text-16">01 노트</p>
-  <p class="layer text product-popup-text-17">02 색연필 세트</p>
-  <p class="layer text product-popup-text-18">03 샤프</p>
-  <p class="layer text product-popup-text-19">12,000원</p>
-  <p class="layer text product-popup-text-20">9,000원</p>
-  <p class="layer text product-popup-text-21">6,000원</p>
-  <img class="layer graphic product-popup-graphic-07" src="assets/scenes/product-popup/product-popup-graphic-07.svg" alt="" draggable="false">
-  <p class="layer text product-popup-text-22">상품 합계</p>
-  <p class="layer text product-popup-text-23">27,000원</p>
-  <p class="layer text product-popup-text-24">배송비</p>
-  <p class="layer text product-popup-text-25">3,000원</p>
-  <img class="layer graphic product-popup-graphic-08" src="assets/scenes/product-popup/product-popup-graphic-08.svg" alt="" draggable="false">
-  <p class="layer text product-popup-text-26">결제 예정 금액</p>
-  <p class="layer text product-popup-text-27">30,000원</p>
-  <img class="layer graphic product-popup-graphic-09" src="assets/scenes/product-popup/product-popup-graphic-09.svg" alt="" draggable="false">
-  <p class="layer text product-popup-text-28">잠깐! 무료배송까지 </p>
-  <p class="layer text product-popup-text-29">3000원 남았어요!!</p>
-  <img class="layer graphic product-popup-graphic-10" src="assets/scenes/product-popup/product-popup-graphic-10.svg" alt="" draggable="false">
-  <p class="layer text product-popup-text-30">ADD MORE</p>
-  <p class="layer text product-popup-text-31">조금 더 담아볼까요?</p>
-  <img class="layer graphic product-popup-graphic-11" src="assets/scenes/product-popup/product-popup-graphic-11.svg" alt="" draggable="false">
-  <p class="layer text product-popup-text-32">×</p>
-  <p class="layer text product-popup-text-33">무료배송까지 3,000원 남았어요!!</p>
-  <p class="layer text product-popup-text-34">27,000 / 30,000원</p>
-  <img class="layer graphic product-popup-graphic-12" src="assets/scenes/product-popup/product-popup-graphic-12.svg" alt="" draggable="false">
-  <p class="layer text product-popup-text-35">선택 상품 담기</p>
-  <p class="layer text product-popup-text-36">장바구니로 돌아가기</p>
-  <img class="layer graphic product-popup-graphic-13" src="assets/scenes/product-popup/product-popup-graphic-13.svg" alt="" draggable="false">
-  <p class="layer text product-popup-text-37">추천 상품</p>
-  <p class="layer text product-popup-text-38">필기류</p>
-  <p class="layer text product-popup-text-39">노트 · 메모</p>
-  <p class="layer text product-popup-text-40">기타 </p>
-  <img class="layer graphic product-popup-graphic-14" src="assets/scenes/product-popup/product-popup-graphic-14.svg" alt="" draggable="false">
-  <p class="layer text product-popup-text-41">메모지</p>
-  <p class="layer text product-popup-text-42">5,000원</p>
-  <p class="layer text product-popup-text-43">지우개</p>
-  <p class="layer text product-popup-text-44">4,500원</p>
-  <p class="layer text product-popup-text-45">크레파스</p>
-  <p class="layer text product-popup-text-46">6,000원</p>
-  <p class="layer text product-popup-text-47">계산기</p>
-  <p class="layer text product-popup-text-48">10,000원</p>
-  <p class="layer text product-popup-text-49">커터칼</p>
-  <p class="layer text product-popup-text-50">6,000원</p>
-  <p class="layer text product-popup-text-51">만년필</p>
-  <p class="layer text product-popup-text-52">15,000원</p>
-  <img class="layer graphic product-popup-graphic-15" src="assets/scenes/product-popup/product-popup-graphic-15.svg" alt="" draggable="false">
+<!-- PDF 06. 결제하기 → 영수증 인출 (js/receipt-print.js) -->
+<section class="scene receipt-print" id="receipt-print" aria-label="영수증 인출">
+  <div class="rp-stage">
+    <div class="rp-paper-shadow" id="rp-shadow">
+      <div class="rp-paper" id="rp-paper">
+        <img class="rp-art" src="assets/scenes/receipts/receipt-base.svg" alt="" draggable="false">
+        <svg class="rp-text" id="rp-text" viewBox="0 0 707.62 1210.9" aria-hidden="true"></svg>
+        <i class="rp-gloss"></i>
+      </div>
+    </div>
+    <div class="rp-slot" id="rp-slot" aria-hidden="true"><i></i></div>
+  </div>
 </section>
 
-<!-- PDF 03. 영수증 비교 -->
-<section class="scene receipts" id="receipts" aria-label="영수증 비교">
-  <div class="receipt-layout">
-  <!-- 왼쪽: 유료배송 영수증 (고정 금액) -->
-  <div class="receipt-paid">
-    <img class="receipt-paper" src="assets/scenes/receipts/receipt-paid.svg" alt="유료배송 영수증" draggable="false">
+<!-- PDF 07. 영수증 이동 → 빨간 박스 → 비교 영수증 (js/receipt-compare.js) -->
+<div class="rc-track" id="rc-track">
+  <div class="rc-pin" id="rc-pin">
+    <div class="rc-sheet rc-left" id="rc-left" aria-hidden="true"><img class="rp-art" src="assets/scenes/receipts/receipt-base.svg" alt="" draggable="false"><svg class="rp-text" viewBox="0 0 707.62 1210.9"></svg></div>
+    <div class="rc-sheet rc-user" id="rc-user" aria-label="내 영수증">
+      <div class="rc-lay rc-lay-a"><img class="rp-art" src="assets/scenes/receipts/receipt-print.svg" alt="" draggable="false"><svg class="rp-text" viewBox="0 0 707.62 1210.9"></svg></div>
+      <div class="rc-lay rc-lay-b"><img class="rp-art" src="assets/scenes/receipts/receipt-base.svg" alt="" draggable="false"><svg class="rp-text" viewBox="0 0 707.62 1210.9"></svg></div>
+    </div>
+    <div class="rc-marks" id="rc-marks"><svg class="rc-hand" id="rc-hand" viewBox="0 0 707.62 1210.9"></svg></div>
+    <section class="scene rc-scene" id="rc-scene" aria-label="영수증 비교">
+      <div class="rc-note" id="rc-note">
+        <img class="layer graphic receipts-graphic-16" src="assets/scenes/receipts/receipts-graphic-16.svg" alt="" draggable="false">
+        <p class="layer text receipts-text-45">만약 추가상품을 구매하지 않았다면,</p>
+        <p class="layer text receipts-text-46">얼마를 결제했을까요?</p>
+      </div>
+      <div class="rc-note rc-note2" id="rc-note2">
+        <img class="layer graphic receipts-graphic-17" src="assets/scenes/receipts/receipts-graphic-17.svg" alt="" draggable="false">
+        <p class="layer text receipts-text-47" id="rc-n2a">배송비는 0원, 추가한 상품은 0원.</p>
+        <p class="layer text receipts-text-48">무료배송을 위해 담은 상품, 정말 필요했던 물건인가요?</p>
+      </div>
+    </section>
   </div>
-  <!-- 오른쪽: 무료배송 영수증 (금액은 HTML에서 변경) -->
-  <div class="receipt-free">
-    <img class="receipt-paper" src="assets/scenes/receipts/receipt-free.svg" alt="무료배송 영수증" draggable="false">
-    <p class="receipt-price receipt-original-price" data-price="original">27,000원</p>
-    <p class="receipt-price receipt-added-price" data-price="added">6,000원</p>
-    <p class="receipt-price receipt-subtotal" data-price="subtotal">33,000원</p>
-    <p class="receipt-price receipt-shipping-price" data-price="shipping">0원</p>
-    <p class="receipt-price receipt-final-price" data-price="total">33,000원</p>
-    <!-- 빨간 강조 표시: 오른쪽 영수증과 함께 이동 -->
-    <img class="receipt-mark receipt-mark-extra" src="assets/scenes/receipts/receipt-mark-extra.svg" alt="">
-    <img class="receipt-mark receipt-mark-total" src="assets/scenes/receipts/receipt-mark-total.svg" alt="">
-    <img class="receipt-mark receipt-mark-underline" src="assets/scenes/receipts/receipt-mark-underline.svg" alt="">
-  </div>
-  <!-- 기존 질문과 마지막 메시지: 독립 레이어 유지 -->
-  <img class="layer graphic receipts-graphic-16" src="assets/scenes/receipts/receipts-graphic-16.svg" alt="" draggable="false">
-  <p class="layer text receipts-text-45">만약 추가상품을 구매하지 않았다면,</p>
-  <p class="layer text receipts-text-46">얼마를 결제했을까요?</p>
-  <img class="layer graphic receipts-graphic-17" src="assets/scenes/receipts/receipts-graphic-17.svg" alt="" draggable="false">
-  <p class="layer text receipts-text-47">배송비는 0원, 추가한 상품은 6,000원.</p>
-  <p class="layer text receipts-text-48">무료배송을 위해 담은 상품, 정말 필요했던 물건인가요?</p>
-  </div>
-</section>
+</div>
 
 <!-- PDF 04. 소비자 1,000명 + 숨겨진 비교/통계 레이어 -->
 <div class="survey-scroll-track">

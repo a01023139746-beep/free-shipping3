@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120.66 95.74">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ff3b3b;
+      }
+
+      .cls-2 {
+        fill: #313439;
+      }
+
+      .cls-3 {
+        fill: #4ba4df;
+      }
+
+      .cls-4 {
+        fill: #57ffa7;
+      }
+
+      .cls-5 {
+        fill: #ffe12e;
+      }
+
+      .cls-6 {
+        fill: #ff7e3e;
+      }
+    </style>
+  </defs>
+  <g id="Layer_2-2" data-name="Layer 2">
+    <g id="_31_crayon" data-name="31_crayon">
+      <path class="cls-3" d="M103.75,23.11l5.26-21.04q1.88-4.14,3.76,0l5.64,21.04H103.75Z"/>
+      <rect class="cls-3" x="101.12" y="23.11" width="19.54" height="71.39" rx="8.94" ry="8.94"/>
+      <rect class="cls-2" x="101.12" y="28.37" width="19.54" height="4.13"/>
+      <rect class="cls-2" x="101.12" y="82.48" width="19.54" height="4.51"/>
+      <ellipse class="cls-2" cx="110.89" cy="57.3" rx="6.39" ry="18.41"/>
+      <path class="cls-3" d="M110.89,44.53H110.89c.83,0,1.51.67,1.51,1.5v22.17c0,.83-.68,1.5-1.51,1.5h0c-.83,0-1.5-.67-1.5-1.5v-22.17C109.39,45.2,110.06,44.53,110.89,44.53Z"/>
+    </g>
+    <g id="_31_crayon-2" data-name="31_crayon">
+      <path class="cls-4" d="M78.47,23.11l5.26-21.04q1.88-4.14,3.76,0l5.64,21.04H78.47Z"/>
+      <rect class="cls-4" x="75.84" y="23.11" width="19.54" height="71.39" rx="8.94" ry="8.94"/>
+      <rect class="cls-2" x="75.84" y="28.37" width="19.54" height="4.13"/>
+      <rect class="cls-2" x="75.84" y="82.48" width="19.54" height="4.51"/>
+      <ellipse class="cls-2" cx="85.61" cy="57.3" rx="6.39" ry="18.41"/>
+      <path class="cls-4" d="M85.61,44.53H85.61c.83,0,1.51.67,1.51,1.5v22.17c0,.83-.68,1.5-1.51,1.5h0c-.83,0-1.5-.67-1.5-1.5v-22.17C84.11,45.2,84.78,44.53,85.61,44.53Z"/>
+    </g>
+    <g id="_31_crayon-3" data-name="31_crayon">
+      <path class="cls-5" d="M53.19,23.77l5.26-21.04q1.88-4.13,3.76,0l5.64,21.04H53.19Z"/>
+      <rect class="cls-5" x="50.56" y="23.77" width="19.54" height="71.39" rx="8.94" ry="8.94"/>
+      <rect class="cls-2" x="50.56" y="29.03" width="19.54" height="4.13"/>
+      <rect class="cls-2" x="50.56" y="83.14" width="19.54" height="4.51"/>
+      <ellipse class="cls-2" cx="60.33" cy="57.97" rx="6.39" ry="18.41"/>
+      <path class="cls-5" d="M60.33,45.19H60.33c.83,0,1.5.67,1.5,1.5v22.17c0,.83-.67,1.51-1.5,1.51h0c-.83,0-1.5-.68-1.5-1.51v-22.17C58.83,45.86,59.5,45.19,60.33,45.19Z"/>
+    </g>
+    <g id="_31_crayon-4" data-name="31_crayon">
+      <path class="cls-6" d="M27.91,23.91l5.26-21.04q1.88-4.13,3.76,0l5.64,21.04H27.91Z"/>
+      <rect class="cls-6" x="25.28" y="23.91" width="19.54" height="71.39" rx="8.94" ry="8.94"/>
+      <rect class="cls-2" x="25.28" y="29.17" width="19.54" height="4.13"/>
+      <rect class="cls-2" x="25.28" y="83.28" width="19.54" height="4.51"/>
+      <ellipse class="cls-2" cx="35.05" cy="58.11" rx="6.39" ry="18.41"/>
+      <path class="cls-6" d="M35.05,45.33H35.05c.83,0,1.5.67,1.5,1.5v22.17c0,.83-.67,1.51-1.5,1.51h0c-.83,0-1.5-.68-1.5-1.51v-22.17C33.55,46,34.22,45.33,35.05,45.33Z"/>
+    </g>
+    <g id="_31_crayon-5" data-name="31_crayon">
+      <path class="cls-1" d="M2.63,24.35L7.89,3.3q1.88-4.13,3.76,0l5.63,21.05H2.63Z"/>
+      <rect class="cls-1" x="0" y="24.35" width="19.54" height="71.39" rx="8.94" ry="8.94"/>
+      <rect class="cls-2" y="29.61" width="19.54" height="4.13"/>
+      <rect class="cls-2" y="83.71" width="19.54" height="4.51"/>
+      <ellipse class="cls-2" cx="9.77" cy="58.54" rx="6.39" ry="18.41"/>
+      <path class="cls-1" d="M9.77,45.76H9.77c.83,0,1.5.68,1.5,1.51v22.17c0,.83-.67,1.5-1.5,1.5h0c-.83,0-1.5-.67-1.5-1.5v-22.17C8.27,46.44,8.94,45.76,9.77,45.76Z"/>
+    </g>
+  </g>
+</svg>

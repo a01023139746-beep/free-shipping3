@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 95.21 113.62">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #313439;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 2.5px;
+      }
+
+      .cls-2 {
+        fill: #313439;
+      }
+
+      .cls-3 {
+        fill: #858c8d;
+      }
+
+      .cls-4 {
+        fill: #204932;
+      }
+
+      .cls-5 {
+        fill: #f7ea52;
+      }
+    </style>
+  </defs>
+  <g id="Layer_2-2" data-name="Layer 2">
+    <g id="_04_fountain_pen" data-name="04_fountain_pen">
+      <g>
+        <rect class="cls-4" x="-8.81" y="57.8" width="59.87" height="24.59" rx="7" ry="7" transform="translate(-52.08 69.81) rotate(-73)"/>
+        <path class="cls-4" d="M.62,95.13l23.52,7.19q-5.91,13.85-16.14,10.72T.62,95.13Z"/>
+        <rect class="cls-3" x="25.74" y="32.24" width="6.42" height="24.59" transform="translate(-22.11 59.19) rotate(-73)"/>
+        <path class="cls-5" d="M21.11,35.43L40.67,6.19l-.14,35.18L21.11,35.43Z"/>
+        <path class="cls-1" d="M38.64,12.84l-6.88,22.49"/>
+        <circle class="cls-2" cx="32.54" cy="32.78" r="2.14"/>
+        <rect class="cls-4" x="35.88" y="25.31" width="78.05" height="25.13" rx="12.56" ry="12.56" transform="translate(16.79 98.43) rotate(-73)"/>
+        <rect class="cls-5" x="63.73" y="51.38" width="6.42" height="25.13" transform="translate(-13.79 109.26) rotate(-73)"/>
+        <rect class="cls-5" x="70.76" y="27.47" width="34.75" height="3.74" rx="1.87" ry="1.87" transform="translate(34.31 105.05) rotate(-73)"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -19,6 +19,7 @@
     stage1Ms: 2800,      // 첫 두 문장 타이핑
     stage2Ms: 1600,      // 장바구니 등장 (그 뒤 문구류 낙하가 이어진다)
     stage3Ms: 1400,      // "이제 결제해볼까?" 타이핑
+    holdBeforeCartMs: 1300, // 마지막 문장이 끝난 뒤 카트 장면으로 넘어가기 전 머무는 시간
     inputGapMs: 500      // 한 단계가 끝난 직후 이 시간 동안은 스크롤을 무시 (관성 스크롤 방지)
   };
   const scene = document.querySelector('#intro');
@@ -176,8 +177,7 @@
       cartElapsed += dt * 1000;
       if (cartElapsed >= TIMING.cartMs) {
         cartState = 2; stageIdx = 4;
-        lockCls.remove('intro-locked');
-        scrollTo(0, cartY() + TIMING.cartFade * innerHeight / 100);
+        scrollTo(0, cartY() + TIMING.cartFade * innerHeight / 100);   // 잠금은 그대로: 결제하기 버튼을 눌러야 다음 장면으로 간다
       }
     }
     render(P); cartEnter();
@@ -185,7 +185,7 @@
   }
   function advance() {
     if (cur || cartState === 1 || stageIdx >= 4) return;
-    if (performance.now() - endAt < TIMING.inputGapMs) return; // 관성 스크롤로 다음 단계가 바로 시작되지 않게
+    if (performance.now() - endAt < (stageIdx === 3 ? TIMING.holdBeforeCartMs : TIMING.inputGapMs)) return; // 관성 스크롤로 다음 단계가 바로 시작되지 않게
     if (stageIdx < 3) cur = { st: STAGES[stageIdx], t: 0, dropping: false };
     else {
       lockCls.remove('intro-locked'); scrollTo(0, cartY()); lockCls.add('intro-locked');
@@ -195,7 +195,9 @@
   }
   const isLocked = () => stageIdx < 4;
   addEventListener('wheel', e => {
-    if (e.ctrlKey || e.defaultPrevented || !isLocked()) return;
+    if (e.ctrlKey || e.defaultPrevented) return;
+    if (stageIdx >= 4) { if (e.deltaY < 0 && scrollY <= minY() + 1 && e.cancelable && !cartScene?.classList.contains('cart--browse')) e.preventDefault(); return; } // 팝업 안에서는 위·아래 스크롤 모두 허용
+    if (!isLocked()) return;
     if (e.deltaY > 0) { if (e.cancelable) e.preventDefault(); advance(); }
     else if (e.deltaY < 0 && e.cancelable) e.preventDefault();
   }, { passive: false });
@@ -212,25 +214,35 @@
     if (['ArrowDown', 'PageDown', ' ', 'End'].includes(e.key)) { e.preventDefault(); advance(); }
     else if (['ArrowUp', 'PageUp', 'Home'].includes(e.key)) e.preventDefault();
   });
-  addEventListener('scroll', () => { if (stageIdx >= 4) cartEnter(); }, { passive: true });
+  // 카트 장면으로 넘어간 뒤에는 위로 스크롤해도 첫 장면으로 돌아가지 않는다 (카트가 완전히 보이는 위치가 맨 위 한계).
+  const minY = () => window.__rpActive ? -1e9 : cartY() + TIMING.cartFade * innerHeight / 100;
+  addEventListener('scroll', () => {
+    if (stageIdx < 4 || window.__rpActive) return;
+    if (scrollY < minY() - 1) scrollTo(0, minY());
+    cartEnter();
+  }, { passive: true });
   addEventListener('resize', fit);
   if (window.ResizeObserver) new ResizeObserver(fit).observe(scene);
   fit();
   if (scrollY > 2 || reduced.matches) finishAll();
-  else { lockCls.add('intro-locked'); render(P); cartEnter(); }
+  else {
+    lockCls.add('intro-locked'); render(P); cartEnter();
+    // 스크롤 없이 영상처럼 자동 재생: 한 단계가 끝나면 다음 단계를 스스로 시작한다
+    const auto = setInterval(() => { if (stageIdx >= 4) return clearInterval(auto); advance(); }, 120);
+  }
   addEventListener('load', () => { fit(); if (scrollY > 2 && stageIdx < 4 && !cur) finishAll(); });
   // 결제하기 클릭 → 흐렸던 카트가 선명해지고, "잠깐! 무료배송까지 3000원 남았어요!!" 박스가 뜬 뒤 '추가 상품 둘러보기' 버튼이 생긴다.
   const cta = cartScene?.querySelector('.cart-cta');
   cta?.addEventListener('click', () => {
     cartScene.classList.remove('cart--entry');
     cartScene.classList.add('cart--popup');
+    lockCls.add('intro-locked');          // 이 장면에서는 버튼을 눌러야만 다음으로 넘어간다 (스크롤로는 안 넘어간다)
   });
   // 추가 상품 둘러보기 → 카트가 어두워지고 상품 선택 팝업이 뜬다. ×, '장바구니로 돌아가기', Esc로 닫는다.
-  const openBrowse = () => cartScene.classList.add('cart--browse');
-  const closeBrowse = () => cartScene.classList.remove('cart--browse');
+  // 팝업이 열려 있는 동안에는 페이지가 아래로 스크롤되지 않게 잠근다 (팝업 안 스크롤만 동작)
+  const openBrowse = () => { cartScene.classList.add('cart--browse'); lockCls.add('intro-locked'); };
+  const closeBrowse = () => { if (!cartScene.classList.contains('cart--browse')) return; cartScene.classList.remove('cart--browse'); };
   cartScene?.querySelector('.cart-cta2')?.addEventListener('click', openBrowse);
-  cartScene?.querySelector('.product-popup-text-32')?.addEventListener('click', closeBrowse);
-  cartScene?.querySelector('.product-popup-text-36')?.addEventListener('click', closeBrowse);
   addEventListener('keydown', e => { if (e.key === 'Escape') closeBrowse(); });
-  window.__intro = { TIMING, get progress() { return P; } };
+  window.__intro = { closeBrowse, openBrowse, TIMING, get progress() { return P; } };
 })();

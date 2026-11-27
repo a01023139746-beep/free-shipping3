@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 117.84 96.15">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke: #1dacfc;
+        stroke-width: 3.78px;
+      }
+
+      .cls-1, .cls-2 {
+        fill: none;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .cls-2 {
+        stroke: #ff3e8d;
+        stroke-width: 3.78px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_2-2" data-name="Layer 2">
+    <g id="_24_paper_clips" data-name="24_paper_clips">
+      <path class="cls-1" d="M24.16,68.29l22.82-46.78c5.7-11.69,22.3-3.6,16.59,8.1l-23.55,48.28c-7.91,16.23-34.69,3.16-26.78-13.06l22.81-46.78c11.6-23.76,47.43-6.28,35.84,17.48l-22.81,46.78c-12.88,26.41-57.77,4.51-44.89-21.89L22.59,22.69"/>
+      <path class="cls-2" d="M64.49,62.4l24.43-45.95c6.11-11.49,22.42-2.82,16.31,8.66l-25.22,47.44c-8.47,15.93-34.79,1.94-26.31-13.99l24.43-45.95c12.41-23.35,47.62-4.63,35.21,18.72l-24.44,45.95c-13.79,25.94-57.89,2.49-44.1-23.45l19.71-37.06"/>
+    </g>
+  </g>
+</svg>

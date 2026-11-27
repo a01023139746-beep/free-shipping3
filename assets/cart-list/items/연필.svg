@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60.77 119.42">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #313439;
+      }
+
+      .cls-2 {
+        fill: #858c8d;
+      }
+
+      .cls-3 {
+        fill: #e3c7a1;
+      }
+
+      .cls-4 {
+        fill: #ed8031;
+      }
+
+      .cls-5 {
+        fill: #ff3e8d;
+      }
+
+      .cls-6 {
+        fill: #ffea27;
+      }
+    </style>
+  </defs>
+  <g id="Layer_2-2" data-name="Layer 2">
+    <g id="_01_pencil" data-name="01_pencil">
+      <g>
+        <rect class="cls-6" x="-16.53" y="41.66" width="91.95" height="23.25" transform="translate(-31.21 58.51) rotate(-66)"/>
+        <rect class="cls-5" x="43.25" y="-3" width="12.15" height="23.25" rx="5.16" ry="5.16" transform="translate(21.38 50.18) rotate(-66)"/>
+        <rect class="cls-2" x="40.17" y="6.9" width="9.51" height="23.25" transform="translate(9.73 52.03) rotate(-66)"/>
+        <rect class="cls-4" x="-20.97" y="52.78" width="79.27" height="5.28" transform="translate(-39.56 49.93) rotate(-66)"/>
+        <path class="cls-3" d="M.13,90.56l21.24,9.46L0,119.42.13,90.56Z"/>
+        <path class="cls-1" d="M0,109.02v10.4s7.73-6.97,7.73-6.97L0,109.02Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

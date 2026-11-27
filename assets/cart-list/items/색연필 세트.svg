@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 113.14 131.4">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ff6700;
+      }
+
+      .cls-2 {
+        fill: #64ffa6;
+      }
+
+      .cls-3 {
+        fill: #313439;
+      }
+
+      .cls-4 {
+        fill: #e3c7a1;
+      }
+
+      .cls-5 {
+        fill: #ff3386;
+      }
+
+      .cls-6 {
+        fill: #ffea27;
+      }
+
+      .cls-7 {
+        fill: #00a4ff;
+      }
+    </style>
+  </defs>
+  <g id="Layer_2-2" data-name="Layer 2">
+    <g id="_09_colored_pencils" data-name="09_colored_pencils">
+      <g>
+        <rect class="cls-5" x="3.04" y="56.49" width="75.39" height="12.49" transform="translate(-31.17 83.34) rotate(-73)"/>
+        <path class="cls-4" d="M45.78,24.86l11.11-14.99.83,18.64L45.78,24.86Z"/>
+        <path class="cls-5" d="M52.29,16.21l4.6-6.34.27,7.83L52.29,16.21Z"/>
+        <rect class="cls-3" x="27.58" y="89.66" width="6.01" height="12.49" rx="2" ry="2" transform="translate(-70.07 97.12) rotate(-73)"/>
+        <rect class="cls-7" x="29.27" y="46.61" width="75.39" height="12.49" transform="translate(-3.16 101.44) rotate(-73)"/>
+        <path class="cls-4" d="M72.01,14.98L83.12,0l.84,18.63L72.01,14.98Z"/>
+        <path class="cls-7" d="M78.53,6.33l4.59-6.33.27,7.82L78.53,6.33Z"/>
+        <rect class="cls-3" x="53.82" y="79.78" width="6.01" height="12.49" rx="2" ry="2" transform="translate(-42.06 115.22) rotate(-73)"/>
+        <rect class="cls-6" x="45.67" y="65.11" width="75.39" height="12.49" transform="translate(-9.24 130.21) rotate(-73)"/>
+        <path class="cls-4" d="M88.42,33.48l11.11-14.99.83,18.64L88.42,33.48Z"/>
+        <path class="cls-6" d="M94.93,24.83l4.6-6.34.27,7.82L94.93,24.83Z"/>
+        <rect class="cls-3" x="70.22" y="98.28" width="6.01" height="12.49" rx="2" ry="2" transform="translate(-48.14 143.99) rotate(-73)"/>
+        <rect class="cls-1" x="58.45" y="87.28" width="75.39" height="12.49" transform="translate(-21.4 158.13) rotate(-73)"/>
+        <path class="cls-4" d="M101.2,55.65l11.11-14.98.83,18.63L101.2,55.65Z"/>
+        <path class="cls-1" d="M107.71,47l4.6-6.33.27,7.82L107.71,47Z"/>
+        <rect class="cls-3" x="83" y="120.46" width="6.01" height="12.49" rx="2" ry="2" transform="translate(-60.3 171.9) rotate(-73)"/>
+        <rect class="cls-2" x="-20.7" y="56.72" width="75.39" height="12.49" transform="translate(-48.19 60.8) rotate(-73)"/>
+        <path class="cls-4" d="M22.04,25.09l11.11-14.98.83,18.63L22.04,25.09Z"/>
+        <path class="cls-2" d="M28.56,16.44l4.59-6.33.27,7.82L28.56,16.44Z"/>
+        <rect class="cls-3" x="3.84" y="89.89" width="6.01" height="12.49" rx="2" ry="2" transform="translate(-87.09 74.58) rotate(-73)"/>
+      </g>
+    </g>
+  </g>
+</svg>

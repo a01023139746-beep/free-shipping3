@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 68.16 112.8">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #dce3de;
+      }
+
+      .cls-2 {
+        fill: #313439;
+      }
+
+      .cls-3 {
+        fill: #858c8d;
+      }
+
+      .cls-4 {
+        fill: #d85988;
+      }
+
+      .cls-5 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <g id="Layer_2-2" data-name="Layer 2">
+    <g id="_26_calculator" data-name="26_calculator">
+      <g>
+        <rect class="cls-2" x="-22.14" y="22.67" width="112.44" height="67.46" rx="9" ry="9" transform="translate(-22.57 90.06) rotate(-89.58)"/>
+        <rect class="cls-1" x="22.65" y="-5.32" width="23.41" height="50.94" rx="3" ry="3" transform="translate(13.95 54.34) rotate(-89.58)"/>
+        <rect class="cls-3" x="28.85" y="-.51" width="11.01" height="38.09" rx="2" ry="2" transform="translate(15.57 52.76) rotate(-89.58)"/>
+        <rect class="cls-5" x="10.31" y="39.27" width="7.34" height="8.72" rx="3" ry="3" transform="translate(-29.75 57.29) rotate(-89.58)"/>
+        <rect class="cls-5" x="23.16" y="39.37" width="7.34" height="8.72" rx="3" ry="3" transform="translate(-17.09 70.23) rotate(-89.58)"/>
+        <rect class="cls-5" x="36.01" y="39.46" width="7.34" height="8.72" rx="3" ry="3" transform="translate(-4.43 83.18) rotate(-89.58)"/>
+        <rect class="cls-4" x="48.86" y="39.56" width="7.34" height="8.72" rx="3" ry="3" transform="translate(8.23 96.12) rotate(-89.58)"/>
+        <rect class="cls-5" x="10.21" y="52.12" width="7.34" height="8.72" rx="3" ry="3" transform="translate(-42.7 69.95) rotate(-89.58)"/>
+        <rect class="cls-5" x="23.06" y="52.22" width="7.34" height="8.72" rx="3" ry="3" transform="translate(-30.04 82.89) rotate(-89.58)"/>
+        <rect class="cls-5" x="35.91" y="52.31" width="7.34" height="8.72" rx="3" ry="3" transform="translate(-17.38 95.83) rotate(-89.58)"/>
+        <rect class="cls-4" x="48.76" y="52.41" width="7.34" height="8.72" rx="3" ry="3" transform="translate(-4.72 108.78) rotate(-89.58)"/>
+        <rect class="cls-5" x="10.12" y="64.97" width="7.34" height="8.72" rx="3" ry="3" transform="translate(-55.64 82.61) rotate(-89.58)"/>
+        <rect class="cls-5" x="22.97" y="65.06" width="7.34" height="8.72" rx="3" ry="3" transform="translate(-42.98 95.55) rotate(-89.58)"/>
+        <rect class="cls-5" x="35.82" y="65.16" width="7.34" height="8.72" rx="3" ry="3" transform="translate(-30.32 108.49) rotate(-89.58)"/>
+        <rect class="cls-4" x="48.67" y="65.25" width="7.34" height="8.72" rx="3" ry="3" transform="translate(-17.66 121.44) rotate(-89.58)"/>
+        <rect class="cls-5" x="10.02" y="77.82" width="7.34" height="8.72" rx="3" ry="3" transform="translate(-68.58 95.27) rotate(-89.58)"/>
+        <rect class="cls-5" x="22.87" y="77.91" width="7.34" height="8.72" rx="3" ry="3" transform="translate(-55.92 108.21) rotate(-89.58)"/>
+        <rect class="cls-5" x="35.72" y="78.01" width="7.34" height="8.72" rx="3" ry="3" transform="translate(-43.26 121.15) rotate(-89.58)"/>
+        <rect class="cls-4" x="48.57" y="78.1" width="7.34" height="8.72" rx="3" ry="3" transform="translate(-30.6 134.1) rotate(-89.58)"/>
+        <rect class="cls-5" x="9.93" y="90.67" width="7.34" height="8.72" rx="3" ry="3" transform="translate(-81.53 107.93) rotate(-89.58)"/>
+        <rect class="cls-5" x="22.78" y="90.76" width="7.34" height="8.72" rx="3" ry="3" transform="translate(-68.87 120.87) rotate(-89.58)"/>
+        <rect class="cls-5" x="35.63" y="90.86" width="7.34" height="8.72" rx="3" ry="3" transform="translate(-56.21 133.81) rotate(-89.58)"/>
+        <rect class="cls-4" x="48.48" y="90.95" width="7.34" height="8.72" rx="3" ry="3" transform="translate(-43.55 146.76) rotate(-89.58)"/>
+      </g>
+    </g>
+  </g>
+</svg>

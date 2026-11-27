@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 62.85 124.9">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #313439;
+      }
+
+      .cls-2 {
+        fill: #4ba4df;
+      }
+
+      .cls-3 {
+        fill: #858c8d;
+      }
+
+      .cls-4 {
+        fill: #c7e7f9;
+      }
+
+      .cls-5 {
+        fill: none;
+        stroke: #4ba4df;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 3.9px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_2-2" data-name="Layer 2">
+    <g id="_03_ballpoint_pen" data-name="03_ballpoint_pen">
+      <g>
+        <rect class="cls-4" x="-17.77" y="52.38" width="93.04" height="20.06" rx="9" ry="9" transform="translate(-39.96 63.29) rotate(-66)"/>
+        <rect class="cls-2" x="1.03" y="79.61" width="31.2" height="20.06" rx="3" ry="3" transform="translate(-72.02 68.37) rotate(-66)"/>
+        <rect class="cls-2" x="42.2" y="6.81" width="16.16" height="14.48" rx="4" ry="4" transform="translate(16.99 54.27) rotate(-66)"/>
+        <rect class="cls-1" x="50.18" y="-.12" width="8.36" height="10.03" rx="3" ry="3" transform="translate(27.77 52.56) rotate(-66)"/>
+        <path class="cls-5" d="M53.77,28.12l7.13,3.17-14.5,32.57"/>
+        <path class="cls-3" d="M2.14,100.26l16.29,7.25-12.63,13.29-5.09-2.27L2.14,100.26Z"/>
+        <rect class="cls-1" x="-.66" y="120.54" width="5.57" height="3.34" rx="1.67" ry="1.67" transform="translate(-110.38 74.44) rotate(-66)"/>
+      </g>
+    </g>
+  </g>
+</svg>

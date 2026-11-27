@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 79.98 128.61">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #313439;
+      }
+
+      .cls-2 {
+        fill: #858c8d;
+      }
+
+      .cls-3 {
+        fill: #f7ea52;
+      }
+    </style>
+  </defs>
+  <g id="Layer_2-2" data-name="Layer 2">
+    <g id="_06_marker" data-name="06_marker">
+      <g>
+        <rect class="cls-2" x="-12.11" y="60.89" width="92.07" height="31.06" rx="10" ry="10" transform="translate(-49.68 76.33) rotate(-66)"/>
+        <rect class="cls-3" x="7.25" y="68.49" width="46.59" height="31.06" transform="translate(-58.63 77.74) rotate(-66)"/>
+        <rect class="cls-1" x="35.33" y="50.25" width="6.66" height="31.06" transform="translate(-37.15 74.34) rotate(-66)"/>
+        <rect class="cls-1" x="19.09" y="86.73" width="6.66" height="31.06" transform="translate(-80.12 81.15) rotate(-66)"/>
+        <rect class="cls-1" x="28.51" y="9.93" width="53.24" height="37.71" rx="10" ry="10" transform="translate(6.41 67.44) rotate(-66)"/>
+        <rect class="cls-2" x="52.78" y="31.94" width="35.5" height="4.99" rx="2.5" ry="2.5" transform="translate(10.39 84.86) rotate(-66)"/>
+        <rect class="cls-1" x="10.64" y="104.46" width="7.76" height="31.06" rx="3.88" ry="3.88" transform="translate(-101 84.45) rotate(-66)"/>
+      </g>
+    </g>
+  </g>
+</svg>

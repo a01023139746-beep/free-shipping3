@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 99.75 99.37">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #1dacfc;
+      }
+
+      .cls-2 {
+        fill: #858c8d;
+      }
+
+      .cls-3 {
+        fill: #fff;
+      }
+
+      .cls-4 {
+        fill: #ff2934;
+      }
+    </style>
+  </defs>
+  <g id="Layer_2-2" data-name="Layer 2">
+    <g id="_22_pushpins" data-name="22_pushpins">
+      <g>
+        <path class="cls-2" d="M26.38,41.03l5.36-2.5,14.56,31.23.45,7.94-5.8-5.44L26.38,41.03Z"/>
+        <path class="cls-4" d="M6.88,13.18l16.06-7.49,12.19,21.48q6.37.83,8.66,5.74l-29.45,13.73q-2.29-4.9,1.16-10.32L6.88,13.18Z"/>
+        <ellipse class="cls-4" cx="14.5" cy="8.54" rx="15.75" ry="5.91" transform="translate(-2.25 6.93) rotate(-25)"/>
+        <rect class="cls-3" x="13.26" y="15.11" width="3.45" height="15.75" rx="1.72" ry="1.72" transform="translate(-8.31 8.49) rotate(-25)"/>
+      </g>
+      <g>
+        <path class="cls-2" d="M68.01,60.19l5.36,2.5-14.57,31.23-5.79,5.45.44-7.95L68.01,60.19Z"/>
+        <path class="cls-1" d="M76.81,27.35l16.06,7.49-8.62,23.15q3.45,5.41,1.17,10.32l-29.45-13.74q2.29-4.9,8.65-5.74L76.81,27.35Z"/>
+        <ellipse class="cls-1" cx="85.26" cy="30.21" rx="5.91" ry="15.75" transform="translate(21.85 94.71) rotate(-65)"/>
+        <rect class="cls-3" x="66.63" y="38.14" width="15.75" height="3.45" rx="1.72" ry="1.72" transform="translate(6.89 90.54) rotate(-65)"/>
+      </g>
+    </g>
+  </g>
+</svg>
